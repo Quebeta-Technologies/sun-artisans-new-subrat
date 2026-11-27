@@ -5,16 +5,16 @@ const occasions = ['Housewarmings', 'Weddings', 'Festivals', 'Corporate gifting'
 
 // Needs 3+ images each: with only 2, the outgoing image would re-enter from the top
 const leftSlides = [
-  { src: '/photo/categories/dining-platters/1.webp', alt: 'Floral ceramic vase gift' },
-  { src: '/photo/categories/god-items/6.webp', alt: 'Brass Ganesha gift' },
-  { src: '/photo/categories/dining-platters/8.webp', alt: 'Floral ceramic bowl gift' },
-  { src: '/photo/categories/other-items/1.webp', alt: 'Brass Radha Krishna jhula gift' },
+  { src: '/photo/categories/god-items/9.webp', alt: 'Ornate brass dancing goddess statue gift' },
+  { src: '/photo/categories/other-items/6.webp', alt: 'Teal and gold ceramic vase with leaf centrepiece gift' },
+  { src: '/photo/categories/god-items/1.webp', alt: 'White Ganesha sculpture with crystal detailing gift' },
+  { src: '/photo/categories/other-items/4.webp', alt: 'Radha Krishna decorative wall piece gift' },
 ]
 const rightSlides = [
-  { src: '/photo/categories/other-items/8.webp', alt: 'Metal vase gift' },
-  { src: '/photo/categories/clocks/11.webp', alt: 'Classic table clock gift' },
-  { src: '/photo/categories/abstract-showpieces/4.webp', alt: 'Brass tree of life gift' },
-  { src: '/photo/categories/dining-platters/5.webp', alt: 'Gold ceramic vase gift' },
+  { src: '/photo/categories/god-items/3.webp', alt: 'Brass Kamdhenu cow and calf gift' },
+  { src: '/photo/categories/frames/2.webp', alt: 'Pink lotus 3D wall art gift' },
+  { src: '/photo/categories/god-items/5.webp', alt: 'Brass Sai Baba murti gift' },
+  { src: '/photo/categories/abstract-showpieces/1.webp', alt: 'Brass bullock cart showpiece gift' },
 ]
 
 // One image visible at a time; every few seconds the next one rises up from below and pushes the current one out the top
