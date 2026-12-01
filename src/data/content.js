@@ -6,7 +6,7 @@ export const store = {
   phone: '9372830261',
   phoneDisplay: '+91 93728 30261',
   whatsapp: '919372830261',
-  email: 'prabhu.artisans@gmail.com',
+  email: 'sales@sunartisans.com',
   addressLines: [
     'Plot No. 106, Ground Floor, Shruthi Enclave',
     'Annasaheb Magar Stadium Road, Udhyamnagar',
