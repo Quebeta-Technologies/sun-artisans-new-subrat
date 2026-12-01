@@ -109,7 +109,8 @@
 @utility btn-ghost-dark { @apply btn border border-brass-light/60 text-chandan hover:bg-white/10; }
 @utility btn-ghost { @apply btn border border-ink/25 text-ink hover:bg-ink/5; }
 @utility field {
-  @apply w-full rounded-md border border-ink/20 bg-chandan-soft px-3 py-1.5 text-sm text-ink placeholder:text-ink-soft/60 focus:border-brass focus:outline-none;
+  /* text-base (16px), not smaller: iOS Safari auto-zooms the page when you tap a field with text under 16px */
+  @apply w-full rounded-md border border-ink/20 bg-chandan-soft px-3 py-1.5 text-base text-ink placeholder:text-ink-soft/60 focus:border-brass focus:outline-none;
 }
 
 /* Hero load: the arch draws its brass outline once, nothing else animates */
