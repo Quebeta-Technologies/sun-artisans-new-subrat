@@ -46,7 +46,7 @@ export default function Contact() {
           <div className="rounded-2xl p-4 sm:p-6" style={{ background: '#faf5ee' }}>
             <h3 className="text-2xl text-[#0b3330]">Send us an enquiry</h3>
             <p className="mt-2 mb-7 text-ink-soft">Ask about a product, price or availability — we'll reply on WhatsApp.</p>
-            <EnquiryForm fields={fields} intro="Hi Sun Artisans, I have an enquiry." submitLabel="Send on WhatsApp" />
+            <EnquiryForm fields={fields} intro="Hi Sun Artisans, I have an enquiry." submitLabel="Send enquiry" />
           </div>
 
           {/* RIGHT — contact details */}

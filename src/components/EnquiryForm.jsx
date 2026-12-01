@@ -76,8 +76,8 @@ export default function EnquiryForm({ fields, intro, submitLabel, dark = false }
         </label>
       ))}
       <div className="sm:col-span-2">
-        <button type="submit" className="btn bg-[#25D366] text-[#0B2A17] hover:bg-[#1EBE5D]">
-          <WhatsAppIcon className="h-5 w-5" /> {submitLabel}
+        <button type="submit" className="btn-primary">
+          {submitLabel}
         </button>
         <p className={`mt-3 text-xs ${dark ? 'text-chandan/60' : 'text-ink-soft'}`}>
           This opens WhatsApp with your details filled in. By sending, you agree to our{' '}
