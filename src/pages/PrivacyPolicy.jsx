@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
       title="Privacy Policy"
       path="/privacy-policy"
       description="How Sun Artisans LLP, Pimpri, Pune collects, uses and protects the personal information you share through our website enquiry forms."
-      updated="12 November 2026"
+      updated="1 December 2026"
     >
       <p>
         {store.legalName} (“Sun Artisans”, “we”, “us”) respects your privacy. This policy explains what personal
@@ -22,7 +22,9 @@ export default function PrivacyPolicy() {
         <li><strong>Trade partner form:</strong> your name, firm or studio name, phone number, email address (optional) and project requirement.</li>
       </ul>
       <p>
-        If you contact us on WhatsApp, by phone or by email, we will also have the details you share through that channel.
+        When you submit a form, it opens WhatsApp with these details filled in, and they reach us only when you press
+        Send. We will also have your WhatsApp name and number, and any details you share with us on WhatsApp, by phone or
+        by email.
       </p>
       <p>
         This website does not use advertising or analytics cookies, and we do not track you across other websites.
@@ -42,9 +44,8 @@ export default function PrivacyPolicy() {
       <h2>3. Who we share it with</h2>
       <p>We share your information only with service providers that help us run this website:</p>
       <ul>
-        <li><strong>Resend</strong>, which delivers form submissions to our email inbox.</li>
+        <li><strong>WhatsApp (Meta)</strong>, which delivers your form enquiries and any messages you send us on WhatsApp.</li>
         <li><strong>Vercel</strong>, which hosts this website.</li>
-        <li><strong>WhatsApp (Meta)</strong>, if you choose to message us on WhatsApp.</li>
         <li><strong>Google Maps</strong>, which displays our store location on the contact section.</li>
       </ul>
       <p>
@@ -60,7 +61,8 @@ export default function PrivacyPolicy() {
 
       <h2>5. Keeping it safe</h2>
       <p>
-        Form submissions are sent over an encrypted (HTTPS) connection and stored in a password-protected mailbox. No
+        Form enquiries are sent through WhatsApp, which encrypts messages end to end, and are kept on our business's
+        WhatsApp account. No
         method of transmission or storage is completely secure, but we take reasonable steps to protect your information.
       </p>
 
