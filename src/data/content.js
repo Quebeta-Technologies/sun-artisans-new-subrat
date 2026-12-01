@@ -12,7 +12,7 @@ export const store = {
     'Annasaheb Magar Stadium Road, Udhyamnagar',
     'Pimpri, Pune – 411018',
   ],
-  hours: '10:30 AM – 8:30 PM',
+  hours: '10:30 AM – 9:30 PM',
   mapsQuery: 'Sun Artisans, Shruthi Enclave, Annasaheb Magar Stadium Road, Udhyamnagar, Pimpri, Pune 411018',
   // TODO: confirm handles with client
   instagram: '',
@@ -58,6 +58,6 @@ export const faqs = [
   { q: 'What products does Sun Artisans sell?', a: 'Sun Artisans offers god murtis and idols, brass items, photo frames and wall art, artificial plants, abstract showpieces, dining platters, clocks and home decor items, all under one roof.' },
   { q: 'Does Sun Artisans work with architects and interior designers?', a: 'Yes — Sun Artisans has a dedicated trade partner program for architects and interior designers, offering trade pricing and project support.' },
   { q: 'Does Sun Artisans offer bulk gifting orders?', a: 'Yes, Sun Artisans offers a curated gifting collection for housewarmings, weddings, festivals and corporate occasions, with bulk-order enquiry support.' },
-  { q: "What are Sun Artisans' store timings?", a: 'Sun Artisans is open from 10:30 AM to 8:30 PM.' },
+  { q: "What are Sun Artisans' store timings?", a: 'Sun Artisans is open from 10:30 AM to 9:30 PM.' },
   { q: 'Does Sun Artisans have an online store?', a: 'Not yet — Sun Artisans currently operates from its Pimpri store, with ecommerce planned as a future phase.' },
 ]
